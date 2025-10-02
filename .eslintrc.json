@@ -1,0 +1,30 @@
+{
+  "env": {
+    "browser": true,
+    "es2021": true,
+    "jest": true,
+    "node": true
+  },
+  "extends": ["airbnb-base"],
+  "parserOptions": {
+    "ecmaVersion": "latest",
+    "sourceType": "module"
+  },
+  "rules": {
+    "no-restricted-syntax": [
+      "error",
+      {
+        "selector": "ForOfStatement",
+        "message": "Запрещено использовать for...of"
+      },
+      {
+        "selector": "LabeledStatement",
+        "message": "Запрещено использовать метки"
+      },
+      {
+        "selector": "WithStatement",
+        "message": "Запрещено использовать with"
+      }
+    ]
+  }
+}
